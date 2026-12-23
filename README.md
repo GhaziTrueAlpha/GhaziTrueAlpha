@@ -212,6 +212,38 @@ I contribute to open-source AI, developer-tooling, security, and documentation p
 
 ---
 
+## Collaborations & Co-authored Work
+
+GitHub shows co-authors on each commit page — here is where I co-author and collaborate, collected in one place.
+
+### Co-authored work
+
+- **25+ co-authored merged pull requests** with [`@helloCompany010`](https://github.com/helloCompany010) — including [`team-max-fort#1`](https://github.com/GhaziTrueAlpha/team-max-fort/pull/1), [`MovieBox#1`](https://github.com/GhaziTrueAlpha/MovieBox/pull/1), and [`GhaziTrueAlpha#3`](https://github.com/GhaziTrueAlpha/GhaziTrueAlpha/pull/3).
+- **AI gamepad gesture eyes** ([`TechDaDan/ai-gamepad-gesture-eyes`](https://github.com/TechDaDan/ai-gamepad-gesture-eyes)) — collaboration with [Paras Deshmukh (@alluringxstalwart)](https://github.com/alluringxstalwart); docs fix merged in [`#1`](https://github.com/TechDaDan/ai-gamepad-gesture-eyes/pull/1).
+
+### Organizations I collaborate in
+
+| Organization | Role | Focus |
+| --- | --- | --- |
+| [retro-ant](https://github.com/retro-ant) | Organization admin | Community & test engineering |
+| [TechDaDan](https://github.com/TechDaDan) | Organization admin | Robotics & AI hardware projects |
+| [Continuum-Insights-Org](https://github.com/Continuum-Insights-Org) | Member | Product engineering |
+
+### Pull requests opened in other organizations
+
+| Organization | Projects & PRs |
+| --- | --- |
+| **Google** | `google-gemini/gemini-cli` [#31026](https://github.com/google-gemini/gemini-cli/pull/31026), [#31027](https://github.com/google-gemini/gemini-cli/pull/31027) · `google/flatbuffers` [#9648](https://github.com/google/flatbuffers/pull/9648) |
+| **Microsoft** | `AI-For-Beginners` [#851](https://github.com/microsoft/AI-For-Beginners/pull/851) · `Web-Dev-For-Beginners` [#2009](https://github.com/microsoft/Web-Dev-For-Beginners/pull/2009) · `ML-For-Beginners` [#1151](https://github.com/microsoft/ML-For-Beginners/pull/1151) · `playwright` [#44974](https://github.com/microsoft/playwright/pull/44974) |
+| **OpenAI** | `openai/openai-cookbook` [#3592](https://github.com/openai/openai-cookbook/pull/3592) |
+| **Anthropic** | `anthropics/claude-cookbooks` [#1075](https://github.com/anthropics/claude-cookbooks/pull/1075) |
+| **Meta / React** | `react/react-native-website` [#5433](https://github.com/react/react-native-website/pull/5433) |
+| **Hugging Face** | `transformers` [#52361](https://github.com/huggingface/transformers/pull/52361) · `smol-course` [#324](https://github.com/huggingface/smol-course/pull/324) |
+
+> Co-authorship is recorded on GitHub commits; collaboration history is also visible through each repository's contributors graph.
+
+---
+
 ## Organizations
 
 <p>
