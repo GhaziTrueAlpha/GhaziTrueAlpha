@@ -146,7 +146,7 @@ I contribute to open-source AI, developer-tooling, security, and documentation p
 
 - **100+ code pull requests** authored across **20 trending AI / GenAI skill repositories** — including `anthropics/skills`, `addyosmani/agent-skills`, `obra/superpowers`, `cloudflare/security-audit-skill`, `usestrix/strix`, `headroomlabs-ai/headroom`, `Graphify-Labs/graphify`, and `K-Dense-AI/scientific-agent-skills` — adding agent skills, security auditing, memory systems, token compression, and developer tooling.
 - **80 documentation and small-fix pull requests** across widely used open-source projects with 2019–2026 history, including merged changes in `tauri-apps/tauri`, `usememos/memos`, and `tw93/Mole`.
-- **152 versioned portfolio repositories** across languages and technologies (see [repositories](https://github.com/GhaziTrueAlpha?tab=repositories)).
+- **150+ versioned portfolio projects** across languages and technologies — see [public repositories](https://github.com/GhaziTrueAlpha?tab=repositories).
 
 ### Selected Merged Contributions
 
@@ -156,8 +156,9 @@ I contribute to open-source AI, developer-tooling, security, and documentation p
 | `usememos/memos` | [#6871](https://github.com/usememos/memos/pull/6871) | Wrapped a bare URL in angle brackets in `README.md` |
 | `tw93/Mole` | [#2663](https://github.com/tw93/Mole/pull/2663) | Wrapped a bare URL in angle brackets in `README.md` |
 | `TechDaDan/ai-gamepad-gesture-eyes` | [#1](https://github.com/TechDaDan/ai-gamepad-gesture-eyes/pull/1) | Fixed clone URL, firmware path, Python entrypoint, dependency notes, and project structure in `README.md` |
-| `ContinuumInsights/steam-varsity-prod-f` | [#1](https://github.com/ContinuumInsights/steam-varsity-prod-f/pull/1) | Added codebase documentation and preview-mode setup |
-| `GhaziTrueAlpha/LMS_Test` | [#1–#11](https://github.com/GhaziTrueAlpha/LMS_Test/pulls?q=is%3Apr+is%3Amerged) | LMS platform features: auth recovery, AWS release automation, artifact integrity, privacy pages |
+| `GhaziTrueAlpha/AR-VRWorkshop` | [#1](https://github.com/GhaziTrueAlpha/AR-VRWorkshop/pull/1) | Added a minimal A-Frame template and AI assistant guidance for the workshop kid guide |
+
+> The live card counts public pull requests from GitHub search. Additional merged pull requests in private repositories are counted by GitHub achievements but not shown on the public card.
 
 ---
 

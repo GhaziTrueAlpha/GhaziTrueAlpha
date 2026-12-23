@@ -25,6 +25,7 @@ jobs:
         run: node scripts/update-contributions.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
 
       - name: Generate GitHub Statistics
         uses: stats-organization/github-readme-stats-action@v2
