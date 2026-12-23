@@ -25,7 +25,11 @@ const API = 'https://api.github.com';
 const RECENT_LIMIT = 5;
 
 function resolveToken() {
-  if (process.env.GITHUB_TOKEN) return process.env.GITHUB_TOKEN.trim();
+  // PROFILE_TOKEN is an optional repository secret with read access to private
+  // repositories. Without it, the workflow's GITHUB_TOKEN only sees public PRs
+  // (plus PRs in this repository).
+  const explicit = process.env.PROFILE_TOKEN || process.env.GITHUB_TOKEN;
+  if (explicit) return explicit.trim();
   try {
     return execFileSync('gh', ['auth', 'token'], {
       encoding: 'utf8',
@@ -133,7 +137,7 @@ function renderSvg({ merged, open, orgs, repos, recentMerged }) {
   );
   out.push(`<title id="contrib-title">Open Source Contributions - ${xml(USERNAME)}</title>`);
   out.push(
-    `<desc id="contrib-desc">${xml(USERNAME)} has authored ${merged.total} merged pull requests and ${open.total} open pull requests across ${repos} repositories.</desc>`,
+    `<desc id="contrib-desc">${xml(USERNAME)} has authored ${merged.total} public merged pull requests and ${open.total} public open pull requests across ${repos} repositories.</desc>`,
   );
   out.push(`<defs>
     <linearGradient id="contrib-bg" x1="0" y1="0" x2="1" y2="1">
@@ -153,7 +157,7 @@ function renderSvg({ merged, open, orgs, repos, recentMerged }) {
     `<text x="${W - PAD}" y="41" text-anchor="end" font-family="${font}" font-size="12" fill="#8B949E">updated ${updated}</text>`,
   );
   out.push(
-    `<text x="${PAD}" y="64" font-family="${font}" font-size="12.5" fill="#8B949E">github.com/${xml(USERNAME)} | pull requests authored across open-source projects</text>`,
+    `<text x="${PAD}" y="64" font-family="${font}" font-size="12.5" fill="#8B949E">github.com/${xml(USERNAME)} | public pull requests authored across open-source projects</text>`,
   );
   out.push(
     `<line x1="${PAD}" y1="80" x2="${W - PAD}" y2="80" stroke="#21262D" stroke-width="1"/>`,
@@ -208,7 +212,7 @@ function renderSvg({ merged, open, orgs, repos, recentMerged }) {
     `<line x1="${PAD}" y1="${footerRuleY}" x2="${W - PAD}" y2="${footerRuleY}" stroke="#21262D" stroke-width="1"/>`,
   );
   out.push(
-    `<text x="${PAD}" y="${footerTextY}" font-family="${font}" font-size="11.5" fill="#8B949E">${xml(merged.total)} merged pull requests | ${xml(orgs.length)} public organizations | regenerated daily by GitHub Actions</text>`,
+    `<text x="${PAD}" y="${footerTextY}" font-family="${font}" font-size="11.5" fill="#8B949E">${xml(merged.total)} public merged pull requests | ${xml(orgs.length)} public organizations | regenerated daily by GitHub Actions</text>`,
   );
   out.push('</svg>');
 
