@@ -1,6 +1,6 @@
 # Mohammad Mustafa Ghazi
 
-**Director & Co-Founder @ Mittyverse | Founder @ Alpha Insiders | AI & Robotics Innovator**
+**Director — Mittyverse | Founder — Alpha Insiders | AI & Robotics Innovator**
 
 Building technology, developing innovative learning ecosystems, and translating emerging technologies into real-world applications.
 
@@ -10,33 +10,34 @@ My work spans **Artificial Intelligence, Robotics, Voice Technology, Immersive T
 
 ## Professional Overview
 
-### Director & Co-Founder — Mittyverse
-[Website](https://www.mittyverse.com) · [About Mittyverse](https://www.mittyverse.com/about-us/)
+### Director — Mittyverse
 
-Leading initiatives at the intersection of technology, education, and innovation through Mittyverse — a hands-on STEAM and emerging technology ecosystem.
+[Official Website](https://www.mittyverse.com) · [About Mittyverse](https://www.mittyverse.com/about-us/)
 
-Mittyverse focuses on empowering the next generation of creators, innovators, and technology leaders through practical, project-based learning.
+Leading initiatives at the intersection of technology, education, and innovation through Mittyverse, a hands-on STEAM education and emerging technology company.
 
-**Key areas of the ecosystem:**
-- Robotics & Engineering (FTC-standard robotics)
-- Artificial Intelligence & Machine Learning
-- Drone Technology & Autonomous Systems
-- CAD, 3D Design & Additive Manufacturing
-- Augmented & Virtual Reality (AR/VR)
-- IoT, Embedded Systems & Automation
-- App & Web Development
-- Coding, Computational Thinking & Design Thinking
-- Entrepreneurship, Innovation & Problem-Solving
+At Mittyverse, we focus on empowering the next generation of creators, innovators, and technology leaders through practical, project-based learning and real-world problem-solving.
 
-Our approach emphasizes learning by doing, real-world projects, mixed-age collaboration, mentorship, and hands-on experimentation.
+**Areas of Work:**
 
-Beyond technology programs, Mittyverse also works towards developing innovation environments, institutional STEAM labs, and opportunities for students to participate in competitions and real-world challenges.
+- **Robotics & Engineering:** Educational, competitive, and intelligent robotic systems.
+- **Artificial Intelligence & Machine Learning:** AI, ML, Generative AI, and agentic systems.
+- **Drone Technology:** Drone building, programming, and autonomous systems.
+- **CAD & Manufacturing:** 3D Design, CAD, 3D Printing, and rapid prototyping.
+- **Immersive Technology:** Augmented Reality, Virtual Reality, and interactive experiences.
+- **IoT & Automation:** Embedded systems, connected devices, and intelligent automation.
+- **Software Development:** App development, web technologies, and programming.
+- **Innovation & Design Thinking:** Product development, engineering challenges, and real-world problem-solving.
+
+Beyond learning programs, our work also involves STEAM lab development, institutional collaborations, curriculum design, technology integration, and innovation initiatives.
+
+Our philosophy is simple: **Learn by building. Innovate by experimenting. Solve real problems.**
 
 ### Founder — Alpha Insiders
 
 Exploring and developing technology-driven products, AI applications, and innovative solutions.
 
-My interests include building practical AI systems, intelligent automation, voice-first applications, and emerging technology products.
+Focused on building practical AI systems, intelligent automation, voice-first applications, and emerging technology products.
 
 ---
 
@@ -53,6 +54,7 @@ I enjoy working across the complete development lifecycle — from researching a
 - Speech-to-Text and Text-to-Speech systems.
 - Multilingual Hindi-English voice interaction.
 - Agentic AI and workflow automation.
+- AI-powered applications and intelligent interfaces.
 
 ### Robotics & Intelligent Systems
 
@@ -69,28 +71,32 @@ I enjoy working across the complete development lifecycle — from researching a
 - WebXR and immersive web applications.
 - Interactive 3D experiences.
 - Digital learning environments.
-- 3D design, prototyping and fabrication.
+- 3D design, prototyping, and fabrication.
 
 ---
 
 ## Selected Projects
 
 ### STEAM DOST
+
 An AI-powered humanoid assistant focused on education and automation.
 
 **Focus:** AI Integration · Voice Interaction · Robotics · Human-Machine Interaction
 
 ### Offline AI Assistant
+
 Developing a local AI assistant with speech recognition, natural voice interaction, and offline inference capabilities.
 
-**Technologies:** Raspberry Pi · Local LLMs · Faster-Whisper · TTS
+**Technologies:** Raspberry Pi · Local LLMs · Faster-Whisper · Text-to-Speech
 
 ### Real-Time AI Calling Agents
-Building conversational voice agents with real-time audio processing and interactive communication.
+
+Building conversational AI agents with real-time audio processing and interactive communication.
 
 **Technologies:** LiveKit · WebRTC · Groq · Whisper · ElevenLabs
 
 ### Smart IoT Door Lock
+
 An intelligent access-control system with RFID authentication, PIN verification, and cloud connectivity.
 
 **Technologies:** Arduino · NodeMCU · RFID · Blynk
@@ -99,17 +105,17 @@ An intelligent access-control system with RFID authentication, PIN verification,
 
 ## Technical Stack
 
-| Area | Technologies |
-|---|---|
-| Programming | Python, JavaScript, Node.js |
-| AI & LLMs | Gemma, LLaMA, Groq, RAG |
-| Knowledge Systems | FAISS, Vector Search |
-| Speech Technology | Faster-Whisper, Coqui TTS, ElevenLabs |
-| AI Automation | n8n, Agentic Workflows |
-| Robotics & IoT | Raspberry Pi, Arduino, ESP32, ESP8266 |
-| Communication | LiveKit, WebRTC |
-| Immersive Tech | A-Frame, WebXR, AR/VR |
-| Infrastructure | Docker, Linux, Git, GitHub |
+| Area                    | Technologies                          |
+| ----------------------- | ------------------------------------- |
+| Programming             | Python, JavaScript, Node.js           |
+| AI & LLMs               | Gemma, LLaMA, Groq, RAG               |
+| Knowledge Systems       | FAISS, Vector Search                  |
+| Speech Technology       | Faster-Whisper, Coqui TTS, ElevenLabs |
+| AI Automation           | n8n, Agentic Workflows                |
+| Robotics & IoT          | Raspberry Pi, Arduino, ESP32, ESP8266 |
+| Real-Time Communication | LiveKit, WebRTC                       |
+| Immersive Technology    | A-Frame, WebXR, AR/VR                 |
+| Infrastructure          | Docker, Linux, Git, GitHub            |
 
 ---
 
@@ -120,6 +126,7 @@ An intelligent access-control system with RFID authentication, PIN verification,
 Contributing to the FIRST Tech Challenge ecosystem in India, supporting robotics education, competition development, technical learning, and collaboration.
 
 Focused on encouraging:
+
 - Engineering and technical excellence.
 - Peer-to-peer learning and collaboration.
 - Gracious Professionalism and Coopertition.
@@ -128,11 +135,11 @@ Focused on encouraging:
 
 ---
 
-## GitHub Statistics
+## GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=GhaziTrueAlpha&show_icons=true&theme=tokyonight&hide_border=true)
+\<p align="center">   \<img src="./profile/stats.svg" alt="GitHub Statistics" height="180" />   \&nbsp;\&nbsp;   \<img src="./profile/top-langs.svg" alt="Top Programming Languages" height="180" /> \</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GhaziTrueAlpha&layout=compact&theme=tokyonight&hide_border=true)
+\<p align="center">   \<i>Statistics are automatically refreshed through GitHub Actions.\</i> \</p>
 
 ---
 
@@ -148,12 +155,12 @@ Work includes exploring new technologies, developing practical learning experien
 
 ## Connect
 
-- **Portfolio:** [ghazitruealpha.co.in](https://ghazitruealpha.co.in)
+- **GitHub:** [GhaziTrueAlpha](https://github.com/GhaziTrueAlpha)
 - **LinkedIn:** [Mohammad Mustafa Ghazi](https://www.linkedin.com/in/mohammad-mustafa-ghazi/)
 - **Mittyverse:** [mittyverse.com](https://www.mittyverse.com)
 
 ---
 
-<p align="center">
-  <i>Turning ideas into technology. Turning technology into impact.</i>
-</p>
+\<p align="center">
+&#x20; \<i>Turning ideas into technology. Turning technology into impact.\</i>
+\</p>
