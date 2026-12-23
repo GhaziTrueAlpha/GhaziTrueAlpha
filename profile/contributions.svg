@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="394" viewBox="0 0 900 394" role="img" aria-labelledby="contrib-title contrib-desc">
+<title id="contrib-title">Open Source Contributions - GhaziTrueAlpha</title>
+<desc id="contrib-desc">GhaziTrueAlpha has authored 16 merged pull requests and 171 open pull requests across 93 repositories.</desc>
+<defs>
+    <linearGradient id="contrib-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+<rect width="900" height="394" rx="14" fill="url(#contrib-bg)" stroke="#30363D" stroke-width="1"/>
+<text x="28" y="42" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700" fill="#79C0FF">Open Source Contributions</text>
+<text x="872" y="41" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8B949E">updated 2026-12-23</text>
+<text x="28" y="64" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8B949E">github.com/GhaziTrueAlpha | pull requests authored across open-source projects</text>
+<line x1="28" y1="80" x2="872" y2="80" stroke="#21262D" stroke-width="1"/>
+<rect x="28.0" y="96" width="202.0" height="68" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+<text x="129.0" y="132" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="700" fill="#F0F6FC">16</text>
+<text x="129.0" y="152" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" letter-spacing="0.3" fill="#8B949E">Merged PRs</text>
+<rect x="242.0" y="96" width="202.0" height="68" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+<text x="343.0" y="132" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="700" fill="#F0F6FC">171</text>
+<text x="343.0" y="152" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" letter-spacing="0.3" fill="#8B949E">Open PRs</text>
+<rect x="456.0" y="96" width="202.0" height="68" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+<text x="557.0" y="132" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="700" fill="#F0F6FC">93</text>
+<text x="557.0" y="152" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" letter-spacing="0.3" fill="#8B949E">Repositories</text>
+<rect x="670.0" y="96" width="202.0" height="68" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+<text x="771.0" y="132" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="700" fill="#F0F6FC">3</text>
+<text x="771.0" y="152" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" letter-spacing="0.3" fill="#8B949E">Organizations</text>
+<text x="28" y="190" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#8B949E">RECENTLY MERGED</text>
+<text x="28" y="212" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#79C0FF">TechDaDan/ai-gamepad-ges...</text>
+<text x="256" y="212" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#C9D1D9">docs: fix clone URL, firmware path, entrypoint, and project s...</text>
+<text x="872" y="212" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#8B949E">2026-12-23</text>
+<text x="28" y="239" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#79C0FF">tauri-apps/tauri #16886</text>
+<text x="256" y="239" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#C9D1D9">docs: add bash language tag to npm command block in ARCHITECT...</text>
+<text x="872" y="239" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#8B949E">2026-12-23</text>
+<text x="28" y="266" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#79C0FF">tw93/Mole #2663</text>
+<text x="256" y="266" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#C9D1D9">docs: wrap bare URL in angle brackets in README.md</text>
+<text x="872" y="266" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#8B949E">2026-12-23</text>
+<text x="28" y="293" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#79C0FF">usememos/memos #6871</text>
+<text x="256" y="293" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#C9D1D9">docs: wrap bare URL in angle brackets in README.md</text>
+<text x="872" y="293" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#8B949E">2026-12-23</text>
+<text x="28" y="320" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#79C0FF">GhaziTrueAlpha/LMS_Test #11</text>
+<text x="256" y="320" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#C9D1D9">Publish public Mittyverse privacy and terms pages</text>
+<text x="872" y="320" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#8B949E">2026-10-31</text>
+<line x1="28" y1="351" x2="872" y2="351" stroke="#21262D" stroke-width="1"/>
+<text x="28" y="372" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#8B949E">16 merged pull requests | 3 public organizations | regenerated daily by GitHub Actions</text>
+</svg>

@@ -136,6 +136,45 @@ Focused on encouraging:
 ---
 
 
+## Open Source Contributions
+
+I contribute to open-source AI, developer-tooling, security, and documentation projects across the GitHub ecosystem.
+
+[![Open Source Contributions — GhaziTrueAlpha](./profile/contributions.svg)](https://github.com/GhaziTrueAlpha?tab=overview)
+
+### Highlights
+
+- **100+ code pull requests** authored across **20 trending AI / GenAI skill repositories** — including `anthropics/skills`, `addyosmani/agent-skills`, `obra/superpowers`, `cloudflare/security-audit-skill`, `usestrix/strix`, `headroomlabs-ai/headroom`, `Graphify-Labs/graphify`, and `K-Dense-AI/scientific-agent-skills` — adding agent skills, security auditing, memory systems, token compression, and developer tooling.
+- **80 documentation and small-fix pull requests** across widely used open-source projects with 2019–2026 history, including merged changes in `tauri-apps/tauri`, `usememos/memos`, and `tw93/Mole`.
+- **152 versioned portfolio repositories** across languages and technologies (see [repositories](https://github.com/GhaziTrueAlpha?tab=repositories)).
+
+### Selected Merged Contributions
+
+| Repository | PR | What changed |
+| --- | --- | --- |
+| `tauri-apps/tauri` | [#16886](https://github.com/tauri-apps/tauri/pull/16886) | Added `bash` language tags to the remaining npm command blocks in `ARCHITECTURE.md` (maintainer-approved) |
+| `usememos/memos` | [#6871](https://github.com/usememos/memos/pull/6871) | Wrapped a bare URL in angle brackets in `README.md` |
+| `tw93/Mole` | [#2663](https://github.com/tw93/Mole/pull/2663) | Wrapped a bare URL in angle brackets in `README.md` |
+| `TechDaDan/ai-gamepad-gesture-eyes` | [#1](https://github.com/TechDaDan/ai-gamepad-gesture-eyes/pull/1) | Fixed clone URL, firmware path, Python entrypoint, dependency notes, and project structure in `README.md` |
+| `ContinuumInsights/steam-varsity-prod-f` | [#1](https://github.com/ContinuumInsights/steam-varsity-prod-f/pull/1) | Added codebase documentation and preview-mode setup |
+| `GhaziTrueAlpha/LMS_Test` | [#1–#11](https://github.com/GhaziTrueAlpha/LMS_Test/pulls?q=is%3Apr+is%3Amerged) | LMS platform features: auth recovery, AWS release automation, artifact integrity, privacy pages |
+
+---
+
+## Organizations
+
+<p>
+  <a href="https://github.com/retro-ant"><img src="https://avatars.githubusercontent.com/u/188092256?v=4&s=120" width="64" height="64" alt="retro-ant" /></a>&nbsp;
+  <a href="https://github.com/TechDaDan"><img src="https://avatars.githubusercontent.com/u/236461390?v=4&s=120" width="64" height="64" alt="TechDaDan" /></a>&nbsp;
+  <a href="https://github.com/Continuum-Insights-Org"><img src="https://avatars.githubusercontent.com/u/243304760?v=4&s=120" width="64" height="64" alt="Continuum-Insights-Org" /></a>
+</p>
+
+- **[retro-ant](https://github.com/retro-ant)** — organization admin
+- **[TechDaDan](https://github.com/TechDaDan)** — organization admin
+- **[Continuum-Insights-Org](https://github.com/Continuum-Insights-Org)** — member
+
+---
+
 ## GitHub Activity
 
 | GitHub Statistics | Top Programming Languages |
@@ -143,7 +182,7 @@ Focused on encouraging:
 | ![GitHub Stats](./profile/stats.svg) | ![Top Languages](./profile/top-langs.svg) |
 
 <p align="center">
-  <i>Automatically updated through GitHub Actions.</i>
+  <i>Contribution card, statistics, and top languages are automatically updated through GitHub Actions.</i>
 </p>
 
 
@@ -165,6 +204,6 @@ Work includes exploring new technologies, developing practical learning experien
 
 ---
 
-\<p align="center">
-&#x20; \<i>Turning ideas into technology. Turning technology into impact.\</i>
-\</p>
+<p align="center">
+  <i>Turning ideas into technology. Turning technology into impact.</i>
+</p>
