@@ -9,8 +9,7 @@ My work spans **Artificial Intelligence, Robotics, Voice Technology, Immersive T
 <p align="center">
   <a href="https://github.com/GhaziTrueAlpha?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="46" height="46" alt="Pull Shark x2 — Bronze" title="Pull Shark x2 — Bronze" /></a>&nbsp;
   <a href="https://github.com/GhaziTrueAlpha?tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="46" height="46" alt="Quickdraw" title="Quickdraw" /></a>&nbsp;
-  <a href="https://github.com/GhaziTrueAlpha?tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="46" height="46" alt="YOLO" title="YOLO" /></a>&nbsp;
-  <a href="https://github.com/GhaziTrueAlpha?tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-bronze-797214f41e7e.png" width="46" height="46" alt="Pair Extraordinaire x2 — Bronze" title="Pair Extraordinaire x2 — Bronze" /></a>
+  <a href="https://github.com/GhaziTrueAlpha?tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="46" height="46" alt="YOLO" title="YOLO" /></a>
 </p>
 
 <p align="center">
