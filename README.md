@@ -228,6 +228,9 @@ GitHub shows co-authors on each commit page — here is where I co-author and co
 | [retro-ant](https://github.com/retro-ant) | Organization admin | Community & test engineering |
 | [TechDaDan](https://github.com/TechDaDan) | Organization admin | Robotics & AI hardware projects |
 | [Continuum-Insights-Org](https://github.com/Continuum-Insights-Org) | Member | Product engineering |
+| [risk-first](https://github.com/risk-first) | Member | Risk-First open-source projects |
+| [dugsiiyeinc](https://github.com/dugsiiyeinc) | Member | Dugsiiye developer community |
+| [XYBERCLAN](https://github.com/XYBERCLAN) | Member | XYBERCLAN developer community |
 
 ### Pull requests opened in other organizations
 
@@ -249,12 +252,18 @@ GitHub shows co-authors on each commit page — here is where I co-author and co
 <p>
   <a href="https://github.com/retro-ant"><img src="https://avatars.githubusercontent.com/u/188092256?v=4&s=120" width="64" height="64" alt="retro-ant" /></a>&nbsp;
   <a href="https://github.com/TechDaDan"><img src="https://avatars.githubusercontent.com/u/236461390?v=4&s=120" width="64" height="64" alt="TechDaDan" /></a>&nbsp;
-  <a href="https://github.com/Continuum-Insights-Org"><img src="https://avatars.githubusercontent.com/u/243304760?v=4&s=120" width="64" height="64" alt="Continuum-Insights-Org" /></a>
+  <a href="https://github.com/Continuum-Insights-Org"><img src="https://avatars.githubusercontent.com/u/243304760?v=4&s=120" width="64" height="64" alt="Continuum-Insights-Org" /></a>&nbsp;
+  <a href="https://github.com/risk-first"><img src="https://avatars.githubusercontent.com/u/37249458?v=4&s=120" width="64" height="64" alt="risk-first" /></a>&nbsp;
+  <a href="https://github.com/dugsiiyeinc"><img src="https://avatars.githubusercontent.com/u/139587143?v=4&s=120" width="64" height="64" alt="dugsiiyeinc" /></a>&nbsp;
+  <a href="https://github.com/XYBERCLAN"><img src="https://avatars.githubusercontent.com/u/212140163?v=4&s=120" width="64" height="64" alt="XYBERCLAN" /></a>
 </p>
 
 - **[retro-ant](https://github.com/retro-ant)** — organization admin
 - **[TechDaDan](https://github.com/TechDaDan)** — organization admin
 - **[Continuum-Insights-Org](https://github.com/Continuum-Insights-Org)** — member
+- **[risk-first](https://github.com/risk-first)** — member
+- **[dugsiiyeinc](https://github.com/dugsiiyeinc)** — member
+- **[XYBERCLAN](https://github.com/XYBERCLAN)** — member
 
 ---
 
