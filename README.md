@@ -231,6 +231,8 @@ GitHub shows co-authors on each commit page — here is where I co-author and co
 | [risk-first](https://github.com/risk-first) | Member | Risk-First open-source projects |
 | [dugsiiyeinc](https://github.com/dugsiiyeinc) | Member | Dugsiiye developer community |
 | [XYBERCLAN](https://github.com/XYBERCLAN) | Member | XYBERCLAN developer community |
+| [PriyanshOrg](https://github.com/PriyanshOrg) | Member | Open-source builder community |
+| [vibe-motion](https://github.com/vibe-motion) | Member | Prompts → code → motion graphics |
 
 ### Pull requests opened in other organizations
 
@@ -242,6 +244,9 @@ GitHub shows co-authors on each commit page — here is where I co-author and co
 | **Anthropic** | `anthropics/claude-cookbooks` [#1075](https://github.com/anthropics/claude-cookbooks/pull/1075) |
 | **Meta / React** | `react/react-native-website` [#5433](https://github.com/react/react-native-website/pull/5433) |
 | **Hugging Face** | `transformers` [#52361](https://github.com/huggingface/transformers/pull/52361) · `smol-course` [#324](https://github.com/huggingface/smol-course/pull/324) |
+| **Python Software Foundation** | `python/cpython` [#164433](https://github.com/python/cpython/pull/164433) |
+| **Ansible** | `ansible/ansible` [#88118](https://github.com/ansible/ansible/pull/88118) |
+| **Svelte** | `sveltejs/svelte` [#19966](https://github.com/sveltejs/svelte/pull/19966), [#19967](https://github.com/sveltejs/svelte/pull/19967) |
 
 > Co-authorship is recorded on GitHub commits; collaboration history is also visible through each repository's contributors graph.
 
@@ -255,7 +260,9 @@ GitHub shows co-authors on each commit page — here is where I co-author and co
   <a href="https://github.com/Continuum-Insights-Org"><img src="https://avatars.githubusercontent.com/u/243304760?v=4&s=120" width="64" height="64" alt="Continuum-Insights-Org" /></a>&nbsp;
   <a href="https://github.com/risk-first"><img src="https://avatars.githubusercontent.com/u/37249458?v=4&s=120" width="64" height="64" alt="risk-first" /></a>&nbsp;
   <a href="https://github.com/dugsiiyeinc"><img src="https://avatars.githubusercontent.com/u/139587143?v=4&s=120" width="64" height="64" alt="dugsiiyeinc" /></a>&nbsp;
-  <a href="https://github.com/XYBERCLAN"><img src="https://avatars.githubusercontent.com/u/212140163?v=4&s=120" width="64" height="64" alt="XYBERCLAN" /></a>
+  <a href="https://github.com/XYBERCLAN"><img src="https://avatars.githubusercontent.com/u/212140163?v=4&s=120" width="64" height="64" alt="XYBERCLAN" /></a>&nbsp;
+  <a href="https://github.com/PriyanshOrg"><img src="https://avatars.githubusercontent.com/u/150340585?v=4&s=120" width="64" height="64" alt="PriyanshOrg" /></a>&nbsp;
+  <a href="https://github.com/vibe-motion"><img src="https://avatars.githubusercontent.com/u/268959773?v=4&s=120" width="64" height="64" alt="vibe-motion" /></a>
 </p>
 
 - **[retro-ant](https://github.com/retro-ant)** — organization admin
@@ -264,6 +271,8 @@ GitHub shows co-authors on each commit page — here is where I co-author and co
 - **[risk-first](https://github.com/risk-first)** — member
 - **[dugsiiyeinc](https://github.com/dugsiiyeinc)** — member
 - **[XYBERCLAN](https://github.com/XYBERCLAN)** — member
+- **[PriyanshOrg](https://github.com/PriyanshOrg)** — member
+- **[vibe-motion](https://github.com/vibe-motion)** — member
 
 ---
 
