@@ -135,13 +135,17 @@ Focused on encouraging:
 
 ---
 
+
 ## GitHub Activity
 
-\<p align="center">   \<img src="./profile/stats.svg" alt="GitHub Statistics" height="180" />   \&nbsp;\&nbsp;   \<img src="./profile/top-langs.svg" alt="Top Programming Languages" height="180" /> \</p>
+| GitHub Statistics | Top Programming Languages |
+|:---:|:---:|
+| ![GitHub Stats](./profile/stats.svg) | ![Top Languages](./profile/top-langs.svg) |
 
-\<p align="center">   \<i>Statistics are automatically refreshed through GitHub Actions.\</i> \</p>
+<p align="center">
+  <i>Automatically updated through GitHub Actions.</i>
+</p>
 
----
 
 ## Additional Experience
 
