@@ -6,6 +6,57 @@ Building technology, developing innovative learning ecosystems, and translating 
 
 My work spans **Artificial Intelligence, Robotics, Voice Technology, Immersive Technologies, Research & Development, and STEAM Innovation.**
 
+<p align="center">
+  <a href="https://github.com/GhaziTrueAlpha?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="46" height="46" alt="Pull Shark x2 — Bronze" title="Pull Shark x2 — Bronze" /></a>&nbsp;
+  <a href="https://github.com/GhaziTrueAlpha?tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="46" height="46" alt="Quickdraw" title="Quickdraw" /></a>&nbsp;
+  <a href="https://github.com/GhaziTrueAlpha?tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="46" height="46" alt="YOLO" title="YOLO" /></a>&nbsp;
+  <a href="https://github.com/GhaziTrueAlpha?tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-bronze-797214f41e7e.png" width="46" height="46" alt="Pair Extraordinaire x2 — Bronze" title="Pair Extraordinaire x2 — Bronze" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/GhaziTrueAlpha?style=for-the-badge&logo=github&label=Followers&color=79C0FF" alt="GitHub Followers" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FGhaziTrueAlpha&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&color=79C0FF" alt="Public Repositories" />
+  <img src="https://img.shields.io/github/last-commit/GhaziTrueAlpha/GhaziTrueAlpha?style=for-the-badge&logo=git&label=Last%20Commit&color=79C0FF" alt="Last Commit" />
+  <img src="https://img.shields.io/github/v/release/GhaziTrueAlpha/Alpha-Insiders-WhatsApp-Privacy?style=for-the-badge&logo=github&label=Latest%20Release&color=79C0FF" alt="Latest Release" />
+  <img src="https://komarev.com/ghpvc/?username=GhaziTrueAlpha&style=for-the-badge&color=79C0FF&label=Profile%20Views" alt="Profile Views" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
+  <img src="https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS" />
+  <img src="https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white" alt="ElevenLabs" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/A--Frame-EF2D5E?style=for-the-badge&logo=aframe&logoColor=white" alt="A-Frame" />
+  <img src="https://img.shields.io/badge/WebXR-5C2D91?style=for-the-badge&logo=webrtc&logoColor=white" alt="WebXR" />
+  <img src="https://img.shields.io/badge/AI%20%26%20Agents-111827?style=for-the-badge" alt="AI & Agents" />
+  <img src="https://img.shields.io/badge/Voice%20AI-6D28D9?style=for-the-badge" alt="Voice AI" />
+  <img src="https://img.shields.io/badge/Robotics-EA580C?style=for-the-badge" alt="Robotics" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Immersive%20Tech-DB2777?style=for-the-badge" alt="Immersive Tech" />
+  <img src="https://img.shields.io/badge/Privacy%20Tools-059669?style=for-the-badge" alt="Privacy Tools" />
+  <img src="https://img.shields.io/badge/Open%20Source-2563EB?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Open Source" />
+</p>
+
 ---
 
 ## Professional Overview
