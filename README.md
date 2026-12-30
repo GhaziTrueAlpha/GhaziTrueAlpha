@@ -233,6 +233,7 @@ GitHub shows co-authors on each commit page — here is where I co-author and co
 | [XYBERCLAN](https://github.com/XYBERCLAN) | Member | XYBERCLAN developer community |
 | [PriyanshOrg](https://github.com/PriyanshOrg) | Member | Open-source builder community |
 | [vibe-motion](https://github.com/vibe-motion) | Member | Prompts → code → motion graphics |
+| [Armbian](https://github.com/armbian) | Member | Linux for single board computers |
 
 ### Pull requests opened in other organizations
 
@@ -247,6 +248,7 @@ GitHub shows co-authors on each commit page — here is where I co-author and co
 | **Python Software Foundation** | `python/cpython` [#164433](https://github.com/python/cpython/pull/164433) |
 | **Ansible** | `ansible/ansible` [#88118](https://github.com/ansible/ansible/pull/88118) |
 | **Svelte** | `sveltejs/svelte` [#19966](https://github.com/sveltejs/svelte/pull/19966), [#19967](https://github.com/sveltejs/svelte/pull/19967) |
+| **Armbian** | `armbian/documentation` [#1894](https://github.com/armbian/documentation/pull/1894) |
 
 > Co-authorship is recorded on GitHub commits; collaboration history is also visible through each repository's contributors graph.
 
@@ -262,7 +264,8 @@ GitHub shows co-authors on each commit page — here is where I co-author and co
   <a href="https://github.com/dugsiiyeinc"><img src="https://avatars.githubusercontent.com/u/139587143?v=4&s=120" width="64" height="64" alt="dugsiiyeinc" /></a>&nbsp;
   <a href="https://github.com/XYBERCLAN"><img src="https://avatars.githubusercontent.com/u/212140163?v=4&s=120" width="64" height="64" alt="XYBERCLAN" /></a>&nbsp;
   <a href="https://github.com/PriyanshOrg"><img src="https://avatars.githubusercontent.com/u/150340585?v=4&s=120" width="64" height="64" alt="PriyanshOrg" /></a>&nbsp;
-  <a href="https://github.com/vibe-motion"><img src="https://avatars.githubusercontent.com/u/268959773?v=4&s=120" width="64" height="64" alt="vibe-motion" /></a>
+  <a href="https://github.com/vibe-motion"><img src="https://avatars.githubusercontent.com/u/268959773?v=4&s=120" width="64" height="64" alt="vibe-motion" /></a>&nbsp;
+  <a href="https://github.com/armbian"><img src="https://avatars.githubusercontent.com/u/15922037?v=4&s=120" width="64" height="64" alt="armbian" /></a>
 </p>
 
 - **[retro-ant](https://github.com/retro-ant)** — organization admin
@@ -273,6 +276,7 @@ GitHub shows co-authors on each commit page — here is where I co-author and co
 - **[XYBERCLAN](https://github.com/XYBERCLAN)** — member
 - **[PriyanshOrg](https://github.com/PriyanshOrg)** — member
 - **[vibe-motion](https://github.com/vibe-motion)** — member
+- **[Armbian](https://github.com/armbian)** — member
 
 ---
 
